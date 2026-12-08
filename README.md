@@ -47,6 +47,11 @@ I'm also a manager for the underlying [Discord Community](https://discord.gg/dig
 
 Learning: ![Elixir](https://img.shields.io/badge/elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white)
 
+## Proof (lesser known for other work)
+
+- `SHA3-512(stdin)= ebdc7fdcfc56eab7b0d971844d6f508e153bf5c65446f87a489eb1e20e95b8601dd800516124281e54d4375577e1b8042ef4df243601f3cf394622ff27cc9fe0`
+- `SHA2-512(stdin)= 19340dc7a28515c631ab01138ebb79ebfa3c35a820a7e23073155efd5f8f804f27fb273ebae7782364c9971fda0a5e542057ffab87f481b9b2f956aa0ef262e8`
+
 ## 🏆 GitHub Stats
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=AtomicMaya&show_icons=true&title_color=ab20fd&icon_color=39ff14&text_color=2D96FF&bg_color=151515"></p>
